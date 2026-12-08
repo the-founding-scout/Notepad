@@ -96,4 +96,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) for 
 
 ## Author
 
-* Abdellah DAKIR ALLAH - a.k.a [black-purple-jr](https://github.com/black-purple-jr) on Github and some other platforms.
+* Abdellah DAKIR ALLAH - a.k.a [the-founding-scout](https://github.com/the-founding-scout) on Github and some other platforms.
